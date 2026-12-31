@@ -1,0 +1,11 @@
+﻿sale_id,customer_name,city,product,category,quantity,amount,sale_date
+1,Rahul,Bengaluru,Laptop,Electronics,1,55000,2026-01-05
+2,Priya,Mumbai,Mobile,Electronics,2,30000,2026-01-10
+3,Amit,Delhi,Chair,Furniture,3,4500,2026-01-15
+4,Sneha,Bengaluru,Table,Furniture,1,8000,2026-02-01
+5,Arjun,Chennai,Headphones,Electronics,2,3000,2026-02-05
+6,Kiran,Hyderabad,Keyboard,Electronics,1,1500,2026-02-10
+7,Ananya,Mumbai,Mouse,Electronics,4,2000,2026-02-15
+8,Vijay,Delhi,Sofa,Furniture,1,25000,2026-03-01
+9,Meena,,Monitor,Electronics,1,12000,2026-03-05
+10,Ravi,Bengaluru,Desk,Furniture,2,10000,2026-03-10
