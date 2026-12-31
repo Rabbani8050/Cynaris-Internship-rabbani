@@ -44,3 +44,55 @@ Understood how SQL is used for practical data analysis.
 
 ### Status
 Week 1 Day 1 practical assignment prepared for review.
+
+
+### CIA Reserach paper
+## CIA Research – SQL Fundamentals
+
+**Date:** 31 December 2026
+
+**Activity:** Asked CIA: "What are the most common SQL mistakes junior data analysts make?"
+
+### Key Insights Learned
+
+**1. Incorrect AND / OR precedence**
+- AND has higher precedence than OR.
+- Incorrect grouping can return unexpected records.
+- Use parentheses to make conditions clear.
+
+Example:
+```sql
+WHERE (department = 'Sales' OR department = 'Marketing')
+AND salary > 50000;
+```
+
+**2. Incorrect NULL comparisons**
+- NULL represents missing or unknown data.
+- Using `= NULL` does not correctly identify missing values.
+- Use `IS NULL` and `IS NOT NULL`.
+
+Example:
+```sql
+SELECT *
+FROM orders
+WHERE discount IS NULL;
+```
+
+**3. Misusing LIKE wildcards**
+- `%` matches zero or more characters.
+- `_` matches exactly one character.
+- Incorrect wildcard placement can return unwanted records.
+- Use the appropriate wildcard pattern when filtering text.
+
+Example:
+```sql
+SELECT *
+FROM employees
+WHERE name LIKE 'A%';
+```
+
+### My Learning Outcome
+
+I learned the importance of logical operator precedence, correct NULL handling and wildcard usage. I will use parentheses for complex conditions and carefully check filtering logic to improve SQL query accuracy.
+
+**CIA Activity Status:** Completed
